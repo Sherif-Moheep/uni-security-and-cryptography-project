@@ -1,0 +1,17 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python bytecode cache
+__pycache__/
+*.py[cod]
+
+# JetBrains IDE settings (PyCharm / IntelliJ)
+.idea/
+
+# Generated share & decrypted outputs (recreated when running visual_crypto.py)
+output/
+
+# OS / Editor junk
+.DS_Store
+Thumbs.db
